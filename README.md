@@ -419,7 +419,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Dos conjuntos de datos de ejemplo con fuente y licencia: los 12 ítems del CPC-12R (inglés y alemán) y 70 ítems Big Five del IPIP (SPI).*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652634.svg)](https://doi.org/10.5281/zenodo.24652634)
-[![Status](https://img.shields.io/badge/status-v1.0.0-4A86E0?style=flat-square)](https://github.com/ArchieJamDev/ItemSemanticLab/releases/tag/v1.0.0)
+[![Status](https://img.shields.io/badge/status-v1.0.3-4A86E0?style=flat-square)](https://github.com/ArchieJamDev/ItemSemanticLab/releases/tag/v1.0.3)
 [![GitHub](https://img.shields.io/badge/GitHub-ArchieJamDev%2FItemSemanticLab-181717?style=flat-square&logo=github)](https://github.com/ArchieJamDev/ItemSemanticLab)
 ![edgemodelr](https://img.shields.io/badge/edgemodelr-%E2%89%A5%200.7.0-181717?style=flat-square)
 ![ItemSemanticLab views](https://komarev.com/ghpvc/?username=ArchieJamDev-ItemSemanticLab&style=flat-square&color=181717&label=ItemSemanticLab+Views)
