@@ -28,6 +28,8 @@
   <a href="https://github.com/ArchieJamDev/MokkenLab"><picture><source media="(prefers-color-scheme: dark)" srcset="mokkenlab-icon-dark.svg"><img src="mokkenlab-icon.svg" alt="MokkenLab" title="MokkenLab" height="48"></picture></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/ArchieJamDev/PLSsemLab"><picture><source media="(prefers-color-scheme: dark)" srcset="plssemlab-icon-dark.svg"><img src="plssemlab-icon.svg" alt="PLSsemLab" title="PLSsemLab" height="48"></picture></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/ArchieJamDev/ItemSemanticLab"><picture><source media="(prefers-color-scheme: dark)" srcset="itemsemanticlab-icon-dark.svg"><img src="itemsemanticlab-icon.svg" alt="ItemSemanticLab" title="ItemSemanticLab" height="48"></picture></a>
 </p>
 
 </div>
@@ -36,12 +38,12 @@
 
 ### About me
 
-I am a psychologist with a Ph.D. and over 20 years of experience working at the intersection of quantitative research, higher education, and data science. Throughout my academic career (as a Senior Professor at UCAB and UNIMET) and my work in organizational consulting, I have specialized in turning complex quantitative methodology into accessible, teaching-oriented tools.  My current focus merges advanced data analysis (Python, R, SQL, Power BI) with edtech and open-source statistical software development. I build jamovi modules such as AssumptionsLab, FiabilityLab, EGAnetLab, MokkenLab and PLSsemLab, specifically created to provide pedagogical support, simplify assumption checking, and enhance methodological training for researchers and students.  
+I am a psychologist with a Ph.D. and over 20 years of experience working at the intersection of quantitative research, higher education, and data science. Throughout my academic career (as a Senior Professor at UCAB and UNIMET) and my work in organizational consulting, I have specialized in turning complex quantitative methodology into accessible, teaching-oriented tools.  My current focus merges advanced data analysis (Python, R, SQL, Power BI) with edtech and open-source statistical software development. I build jamovi modules such as AssumptionsLab, FiabilityLab, EGAnetLab, MokkenLab, PLSsemLab and ItemSemanticLab, specifically created to provide pedagogical support, simplify assumption checking, and enhance methodological training for researchers and students.  
 
 I combine published scientific research with the creation of educational software and research tools designed to make data analysis intuitive, rigorous, and actionable.
 
 ### Sobre mí
-<i>Soy psicólogo con doctorado y más de 20 años de experiencia en la intersección entre la investigación cuantitativa, la educación superior y la ciencia de datos aplicada. A lo largo de mi trayectoria académica (como Profesor Titular en la UCAB y UNIMET) y mi práctica en consultoría organizacional, me he especializado en transformar la complejidad metodológica en herramientas accesibles y didácticas.  Mi enfoque actual combina el análisis avanzado de datos (Python, R, SQL, Power BI) con el desarrollo de software educativo y estadístico de código abierto. Soy creador de módulos para jamovi como AssumptionsLab, FiabilityLab, EGAnetLab, MokkenLab y PLSsemLab, diseñados específicamente para brindar acompañamiento pedagógico, facilitar la verificación rigurosa de supuestos e impulsar el aprendizaje práctico de la estadística en entornos universitarios e investigadores.  
+<i>Soy psicólogo con doctorado y más de 20 años de experiencia en la intersección entre la investigación cuantitativa, la educación superior y la ciencia de datos aplicada. A lo largo de mi trayectoria académica (como Profesor Titular en la UCAB y UNIMET) y mi práctica en consultoría organizacional, me he especializado en transformar la complejidad metodológica en herramientas accesibles y didácticas.  Mi enfoque actual combina el análisis avanzado de datos (Python, R, SQL, Power BI) con el desarrollo de software educativo y estadístico de código abierto. Soy creador de módulos para jamovi como AssumptionsLab, FiabilityLab, EGAnetLab, MokkenLab, PLSsemLab e ItemSemanticLab, diseñados específicamente para brindar acompañamiento pedagógico, facilitar la verificación rigurosa de supuestos e impulsar el aprendizaje práctico de la estadística en entornos universitarios e investigadores.  
 
 Combino la investigación científica publicada con el diseño de soluciones EdTech y herramientas de apoyo metodológico que humanizan la enseñanza de los datos y optimizan la toma de decisiones basada en evidencia. </i>
 
@@ -375,6 +377,56 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 </div>
 
 </details>
+
+---
+
+<table>
+<tr>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="itemsemanticlab-logo-dark.svg">
+  <img src="itemsemanticlab-logo.svg" alt="ItemSemanticLab" width="440">
+</picture>
+</td>
+</tr>
+<tr>
+<td>
+
+*Semantic similarity of the items of a scale for jamovi: which items say almost the same thing, and does that show up in the answers?*
+
+</td>
+</tr>
+</table>
+
+**ItemSemanticLab** is an open-source jamovi module that computes the semantic similarity of the items of a scale with sentence-embedding models that run on your own computer, and relates it to the residual correlations of a confirmatory factor analysis (local dependence) and to differential item functioning (DIF). It uses the [edgemodelr](https://cran.r-project.org/package=edgemodelr) R package and GGUF models.
+
+- **Semantic similarity within a scale:** item × item similarity matrix, heat map, dendrogram, network of the items and the most similar pairs.
+- **Local models, no API key:** four multilingual embedding models (126 MB to 605 MB) are downloaded once to your computer; no text leaves it. It needs the desktop version of jamovi and cannot be used in the cloud.
+- **One model against another:** agreement between two models (Spearman correlation of the pair similarities, and the most similar item of each item in both models).
+- **Link with the answers:** residual correlations of a confirmatory factor model (lavaan) and DIF of every item, next to the semantic similarity; a model diagram with residuals and similarity and a plot of similarity against residual correlation.
+- **Between language versions:** similarity between two versions of the same items and of each item with its translation.
+- **Teaching, not only computing:** "How to read" guides and an applied interpretation in plain language, in **English and Spanish**, following jamovi's language.
+- Two bundled example datasets with source and licence: the 12 items of the CPC-12R (English and German) and 70 IPIP Big Five items (SPI).
+
+*ItemSemanticLab es un módulo de código abierto para jamovi que calcula la similitud semántica de los ítems de una escala con modelos de incrustación de oraciones que corren en tu propia computadora, y la relaciona con las correlaciones residuales de un análisis factorial confirmatorio (dependencia local) y con el funcionamiento diferencial de los ítems (DIF). Usa el paquete de R edgemodelr y modelos GGUF.*
+
+- *Similitud semántica dentro de una escala: matriz de similitud ítem × ítem, mapa de calor, dendrograma, red de los ítems y los pares más parecidos.*
+- *Modelos locales, sin clave de API: cuatro modelos de incrustación multilingües (de 126 MB a 605 MB) se descargan una sola vez a tu computadora; ningún texto sale de tu equipo. Requiere la versión de escritorio de jamovi y no funciona en la nube.*
+- *Un modelo frente a otro: acuerdo entre dos modelos (correlación de Spearman de las similitudes de los pares y el ítem más parecido de cada ítem en ambos modelos).*
+- *Vínculo con las respuestas: correlaciones residuales de un modelo factorial confirmatorio (lavaan) y DIF de cada ítem, junto a la similitud semántica; diagrama del modelo con residuos y similitud y gráfico de la similitud frente a la correlación residual.*
+- *Entre versiones en dos idiomas: similitud entre dos versiones de los mismos ítems y de cada ítem con su traducción.*
+- *Enseñar, no solo calcular: guías de "Cómo leer" e interpretación aplicada en lenguaje sencillo, en español e inglés, siguiendo el idioma de jamovi.*
+- *Dos conjuntos de datos de ejemplo con fuente y licencia: los 12 ítems del CPC-12R (inglés y alemán) y 70 ítems Big Five del IPIP (SPI).*
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652634.svg)](https://doi.org/10.5281/zenodo.24652634)
+[![Status](https://img.shields.io/badge/status-v1.0.0-4A86E0?style=flat-square)](https://github.com/ArchieJamDev/ItemSemanticLab/releases/tag/v1.0.0)
+[![GitHub](https://img.shields.io/badge/GitHub-ArchieJamDev%2FItemSemanticLab-181717?style=flat-square&logo=github)](https://github.com/ArchieJamDev/ItemSemanticLab)
+![edgemodelr](https://img.shields.io/badge/edgemodelr-%E2%89%A5%200.7.0-181717?style=flat-square)
+![ItemSemanticLab views](https://komarev.com/ghpvc/?username=ArchieJamDev-ItemSemanticLab&style=flat-square&color=181717&label=ItemSemanticLab+Views)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/ItemSemanticLab_demo.gif" width="90%" alt="ItemSemanticLab demo">
+</p>
 
 ---
 
