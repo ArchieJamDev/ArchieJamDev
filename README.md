@@ -385,7 +385,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 <td>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="itemsemanticlab-logo-dark.svg">
-  <img src="itemsemanticlab-logo.svg" alt="ItemSemanticLab" width="440">
+  <img src="itemsemanticlab-logo.svg" alt="ItemSemanticLab" width="600">
 </picture>
 </td>
 </tr>
