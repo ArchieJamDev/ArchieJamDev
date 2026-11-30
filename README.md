@@ -82,10 +82,14 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Cada resultado reportado en inglés y español, con una casilla de Explicaciones para un informe compacto.*
 - *Más de 80 pruebas automatizadas (casos límite y cambio de idioma) corriendo en CI en cada push, más validación Monte Carlo de las reglas de decisión del módulo. La versión 1.8.0 está en revisión para la biblioteca de jamovi.*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22209135.svg)](https://doi.org/10.5281/zenodo.22209135)
-[![Status](https://img.shields.io/badge/status-v1.8.0-4A86E0?style=flat-square)](https://github.com/ArchieJamDev/AssumptionsLab/releases/tag/v1.8.0)
-[![GitHub](https://img.shields.io/badge/GitHub-ArchieJamDev%2FAssumptionsLab-181717?style=flat-square&logo=github)](https://github.com/ArchieJamDev/AssumptionsLab)
-![AssumptionsLab views](https://komarev.com/ghpvc/?username=ArchieJamDev-AssumptionsLab&style=flat-square&color=181717&label=AssumptionsLab+Views)
+<p>
+  <a href="https://github.com/ArchieJamDev/AssumptionsLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
+  <a href="https://github.com/ArchieJamDev/AssumptionsLab/releases"><img src="https://img.shields.io/github/v/release/ArchieJamDev/AssumptionsLab?label=release&color=4A86E0" alt="Release"></a>
+  <a href="https://doi.org/10.5281/zenodo.22209135"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.22209135.svg" alt="DOI (all versions, resolves to the latest)"></a>
+  <img src="https://img.shields.io/badge/jamovi-%E2%89%A5%2028.3.0-4A86E0" alt="jamovi ≥ 28.3.0">
+  <a href="https://github.com/ArchieJamDev/AssumptionsLab/actions/workflows/jamovi-check.yml"><img src="https://github.com/ArchieJamDev/AssumptionsLab/actions/workflows/jamovi-check.yml/badge.svg" alt="CI"></a>
+  <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-AssumptionsLab&label=views&color=lightgrey&style=flat" alt="Views">
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/AssumptionsLab_demo.gif" width="90%" alt="AssumptionsLab demo">
@@ -176,10 +180,14 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Cada resultado reportado en inglés y español.*
 - *36 pruebas automatizadas corriendo en CI en cada push.*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22682200.svg)](https://doi.org/10.5281/zenodo.22682200)
-[![Status](https://img.shields.io/badge/status-v1.5.0-4A86E0?style=flat-square)](https://github.com/ArchieJamDev/FiabilityLab)
-[![GitHub](https://img.shields.io/badge/GitHub-ArchieJamDev%2FFiabilityLab-181717?style=flat-square&logo=github)](https://github.com/ArchieJamDev/FiabilityLab)
-![FiabilityLab views](https://komarev.com/ghpvc/?username=ArchieJamDev-FiabilityLab&style=flat-square&color=181717&label=FiabilityLab+Views)
+<p>
+  <a href="https://github.com/ArchieJamDev/FiabilityLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
+  <a href="https://github.com/ArchieJamDev/FiabilityLab/releases"><img src="https://img.shields.io/github/v/release/ArchieJamDev/FiabilityLab?label=release&color=4A86E0" alt="Release"></a>
+  <a href="https://doi.org/10.5281/zenodo.22682200"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.22682200.svg" alt="DOI (all versions, resolves to the latest)"></a>
+  <img src="https://img.shields.io/badge/jamovi-%E2%89%A5%201.0.8-4A86E0" alt="jamovi ≥ 1.0.8">
+  <a href="https://github.com/ArchieJamDev/FiabilityLab/actions/workflows/jamovi-check.yml"><img src="https://github.com/ArchieJamDev/FiabilityLab/actions/workflows/jamovi-check.yml/badge.svg" alt="CI"></a>
+  <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-FiabilityLab&label=views&color=lightgrey&style=flat" alt="Views">
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/FiabilityLab_demo.gif" width="90%" alt="FiabilityLab demo">
@@ -208,7 +216,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 
 **EGAnetLab** is an open-source jamovi module that brings the network psychometrics of the [EGAnet](https://r-ega.net) R package to jamovi. It estimates the items' network of partial correlations and its communities (the dimensions), and then builds the evidence around that answer: bootstrap stability, redundancy, information-theoretic fit, hierarchical and wording-effect structures, invariance across groups and change over time.
 
-- **2 analyses, all of EGAnet's core; current version [v1.0.7](https://github.com/ArchieJamDev/EGAnetLab/releases/tag/v1.0.7), in the jamovi Library since 1.0.2:** EGA with a choice of correlation, network model and community algorithm; bootEGA with item and dimension stability; UVA redundancy; network loadings and scores; TEFI comparison of competing structures; CFA, also on random exploration/confirmation subsamples; hierEGA and riEGA; invariance and NetworkComparisonTest (including paired pre/post samples); qgraph/bootnet centrality and edge accuracy; and Dynamic EGA for intensive longitudinal data.
+- **2 analyses, all of EGAnet's core; current version [v1.0.8](https://github.com/ArchieJamDev/EGAnetLab/releases/tag/v1.0.8), in the jamovi Library since 1.0.2:** EGA with a choice of correlation, network model and community algorithm; bootEGA with item and dimension stability; UVA redundancy; network loadings and scores; TEFI comparison of competing structures; CFA, also on random exploration/confirmation subsamples; hierEGA and riEGA; invariance and NetworkComparisonTest (including paired pre/post samples); qgraph/bootnet centrality and edge accuracy; and Dynamic EGA for intensive longitudinal data.
 - Every report opens with a **key findings summary**: main findings, uncertainties and warnings.
 - Three bundled public datasets and **more than 100 automated tests**, including stress tests with missing data and small samples, plus a validation of every procedure against direct EGAnet calls, running in CI on every push.
 - Continuous, ordinal and dichotomous items, with highly customisable network plots that follow jamovi's theme and colour palette.
@@ -216,18 +224,22 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 
 *EGAnetLab es un módulo de código abierto para jamovi que lleva el Análisis Exploratorio de Grafos del paquete de R EGAnet a jamovi. Estima la red de correlaciones parciales entre ítems y sus comunidades (las dimensiones), y luego construye la evidencia alrededor de esa respuesta: estabilidad por bootstrap, redundancia, ajuste, estructuras jerárquicas y efectos de redacción, invarianza entre grupos y cambio en el tiempo.*
 
-- *2 análisis con todo el núcleo de EGAnet; versión actual [v1.0.7](https://github.com/ArchieJamDev/EGAnetLab/releases/tag/v1.0.7), en la biblioteca de jamovi desde la 1.0.2: EGA con elección de correlación, modelo de red y algoritmo de comunidades; bootEGA con estabilidad de ítems y dimensiones; redundancia con UVA; cargas y puntuaciones de red; comparación de estructuras con TEFI; AFC, también con SubMuestras de Exploración y Confirmación; hierEGA y riEGA; invarianza y NetworkComparisonTest (incluido pre/post); centralidad y precisión de aristas con qgraph y bootnet; y EGA dinámico para datos longitudinales intensivos.*
+- *2 análisis con todo el núcleo de EGAnet; versión actual [v1.0.8](https://github.com/ArchieJamDev/EGAnetLab/releases/tag/v1.0.8), en la biblioteca de jamovi desde la 1.0.2: EGA con elección de correlación, modelo de red y algoritmo de comunidades; bootEGA con estabilidad de ítems y dimensiones; redundancia con UVA; cargas y puntuaciones de red; comparación de estructuras con TEFI; AFC, también con SubMuestras de Exploración y Confirmación; hierEGA y riEGA; invarianza y NetworkComparisonTest (incluido pre/post); centralidad y precisión de aristas con qgraph y bootnet; y EGA dinámico para datos longitudinales intensivos.*
 - *Cada informe abre con un Resumen de hallazgos: hallazgos principales, incertidumbres y advertencias.*
 - *Tres conjuntos de datos públicos incluidos y más de 100 pruebas automatizadas, con pruebas de esfuerzo de datos ausentes y muestras pequeñas, y una validación de cada procedimiento frente a llamadas directas a EGAnet, corriendo en CI en cada push.*
 - *Ítems continuos, ordinales y dicotómicos, con gráficos de red altamente configurables que siguen el tema y la paleta de colores de jamovi.*
 - *Cada opción con su párrafo explicativo, y un informe en español o inglés que sigue el idioma configurado en jamovi.*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23886111.svg)](https://doi.org/10.5281/zenodo.23886111)
-[![Status](https://img.shields.io/badge/status-v1.0.7-4A86E0?style=flat-square)](https://github.com/ArchieJamDev/EGAnetLab/releases/tag/v1.0.7)
-[![jamovi Library](https://img.shields.io/badge/jamovi_Library-available-E6AC40?style=flat-square)](https://github.com/ArchieJamDev/EGAnetLab#installation)
-[![GitHub](https://img.shields.io/badge/GitHub-ArchieJamDev%2FEGAnetLab-181717?style=flat-square&logo=github)](https://github.com/ArchieJamDev/EGAnetLab)
-![EGAnet](https://img.shields.io/badge/EGAnet-%E2%89%A5%202.3.0-181717?style=flat-square)
-![EGAnetLab views](https://komarev.com/ghpvc/?username=ArchieJamDev-EGAnetLab&style=flat-square&color=181717&label=EGAnetLab+Views)
+<p>
+  <a href="https://github.com/ArchieJamDev/EGAnetLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
+  <a href="https://github.com/ArchieJamDev/EGAnetLab/releases"><img src="https://img.shields.io/github/v/release/ArchieJamDev/EGAnetLab?label=release&color=4A86E0" alt="Release"></a>
+  <a href="https://doi.org/10.5281/zenodo.23886111"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23886111.svg" alt="DOI (all versions, resolves to the latest)"></a>
+  <img src="https://img.shields.io/badge/EGAnet-%E2%89%A5%202.3.0-E6AC40" alt="EGAnet ≥ 2.3.0">
+  <img src="https://img.shields.io/badge/jamovi-%E2%89%A5%201.0.8-4A86E0" alt="jamovi ≥ 1.0.8">
+  <img src="https://img.shields.io/badge/jamovi%20Library-available-6B9DE8" alt="Available in the jamovi Library">
+  <a href="https://github.com/ArchieJamDev/EGAnetLab/actions/workflows/jamovi-check.yml"><img src="https://github.com/ArchieJamDev/EGAnetLab/actions/workflows/jamovi-check.yml/badge.svg" alt="CI"></a>
+  <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-EGAnetLab&label=views&color=lightgrey&style=flat" alt="Views">
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/EGAnetLab_demo.gif" width="90%" alt="EGAnetLab demo">
@@ -262,7 +274,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - **Two-Level Mokken Scale Analysis** for raters nested in subjects: within, between and ratio coefficients, intraclass correlations and weights for Guttman errors.
 - Before every table, a **"How to read" guide**: what the statistic measures, what values to expect and the most common misreading.
 - **14 plots** (item response functions, item pairs, P-matrix, violation profile, *H<sub>ij</sub>* heat map and more), all driven by one shared plot-settings panel, following jamovi's theme and colour palette.
-- Four bundled public datasets (including the clustered-item TROG test), **more than 500 automated tests** (including regression tests for every audit finding) running in CI on Linux, macOS and Windows on every push, and every number checked against direct mokken calls, also in CI; current version [v1.0.4](https://github.com/ArchieJamDev/MokkenLab/releases/tag/v1.0.4), which addresses every point of jamovi's audits; MokkenLab is in the **jamovi Library** since 1.0.1, and 1.0.4 has been submitted to update it.
+- Four bundled public datasets (including the clustered-item TROG test), **more than 500 automated tests** (including regression tests for every audit finding) running in CI on Linux, macOS and Windows on every push, and every number checked against direct mokken calls, also in CI; current version [v1.0.5](https://github.com/ArchieJamDev/MokkenLab/releases/tag/v1.0.5), which addresses every point of jamovi's audits and is the version in the **jamovi Library** (MokkenLab is there since 1.0.1).
 - Every option with an explanatory paragraph, a key findings summary, native citations in every method-backed table, and every result reported in **English and Spanish**.
 
 *MokkenLab es un módulo de código abierto para jamovi que lleva todas las capacidades del paquete de R mokken, de teoría de respuesta al ítem no paramétrica, a jamovi. Evalúa si un conjunto de ítems dicotómicos u ordinales ordena a las personas de forma consistente en un mismo rasgo latente, y construye la evidencia alrededor de esa respuesta: coeficientes de escalabilidad, selección automática de ítems, los supuestos que dan sentido al puntaje total y el orden invariante de los ítems.*
@@ -273,15 +285,19 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Análisis de Mokken de dos niveles para evaluadores anidados en sujetos: coeficientes dentro, entre y su razón, correlaciones intraclase y pesos para errores de Guttman.*
 - *Antes de cada tabla, una guía de cómo leerla: qué mide el estadístico, qué valores esperar y la lectura errónea más común.*
 - *14 gráficos (funciones de respuesta, pares de ítems, matriz P, perfil de violaciones, mapa de calor de H<sub>ij</sub> y más), todos controlados desde un mismo panel de ajustes, siguiendo el tema y la paleta de colores de jamovi.*
-- *Cuatro conjuntos de datos públicos incluidos (entre ellos el test TROG de ítems agrupados), más de 500 pruebas automatizadas (entre ellas pruebas de regresión para cada hallazgo de las auditorías) corriendo en CI en Linux, macOS y Windows en cada push, y cada número contrastado con llamadas directas a mokken, también en CI; versión actual [v1.0.4](https://github.com/ArchieJamDev/MokkenLab/releases/tag/v1.0.4), que atiende todas las observaciones de las auditorías de jamovi; MokkenLab está en la biblioteca de jamovi desde la 1.0.1, y la 1.0.4 ya se envió para actualizarla.*
+- *Cuatro conjuntos de datos públicos incluidos (entre ellos el test TROG de ítems agrupados), más de 500 pruebas automatizadas (entre ellas pruebas de regresión para cada hallazgo de las auditorías) corriendo en CI en Linux, macOS y Windows en cada push, y cada número contrastado con llamadas directas a mokken, también en CI; versión actual [v1.0.5](https://github.com/ArchieJamDev/MokkenLab/releases/tag/v1.0.5), que atiende todas las observaciones de las auditorías de jamovi y es la versión que está en la biblioteca de jamovi (MokkenLab está ahí desde la 1.0.1).*
 - *Cada opción con su párrafo explicativo, un Resumen de hallazgos, citas nativas en cada tabla y cada resultado reportado en inglés y español.*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23955263.svg)](https://doi.org/10.5281/zenodo.23955263)
-[![Status](https://img.shields.io/badge/status-v1.0.4-4A86E0?style=flat-square)](https://github.com/ArchieJamDev/MokkenLab/releases/tag/v1.0.4)
-[![jamovi Library](https://img.shields.io/badge/jamovi_Library-available-E6AC40?style=flat-square)](https://github.com/ArchieJamDev/MokkenLab#installation)
-[![GitHub](https://img.shields.io/badge/GitHub-ArchieJamDev%2FMokkenLab-181717?style=flat-square&logo=github)](https://github.com/ArchieJamDev/MokkenLab)
-![mokken](https://img.shields.io/badge/mokken-%E2%89%A5%203.1.2-181717?style=flat-square)
-![MokkenLab views](https://komarev.com/ghpvc/?username=ArchieJamDev-MokkenLab&style=flat-square&color=181717&label=MokkenLab+Views)
+<p>
+  <a href="https://github.com/ArchieJamDev/MokkenLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
+  <a href="https://github.com/ArchieJamDev/MokkenLab/releases"><img src="https://img.shields.io/github/v/release/ArchieJamDev/MokkenLab?label=release&color=4A86E0" alt="Release"></a>
+  <a href="https://doi.org/10.5281/zenodo.23955263"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23955263.svg" alt="DOI (all versions, resolves to the latest)"></a>
+  <img src="https://img.shields.io/badge/mokken-%E2%89%A5%203.1.2-E6AC40" alt="mokken ≥ 3.1.2">
+  <img src="https://img.shields.io/badge/jamovi-%E2%89%A5%201.0.8-4A86E0" alt="jamovi ≥ 1.0.8">
+  <img src="https://img.shields.io/badge/jamovi%20Library-available-6B9DE8" alt="Available in the jamovi Library">
+  <a href="https://github.com/ArchieJamDev/MokkenLab/actions/workflows/jamovi-check.yml"><img src="https://github.com/ArchieJamDev/MokkenLab/actions/workflows/jamovi-check.yml/badge.svg" alt="CI"></a>
+  <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-MokkenLab&label=views&color=lightgrey&style=flat" alt="Views">
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/MokkenLab_demo.gif" width="90%" alt="MokkenLab demo">
@@ -302,6 +318,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 <td>
 
 *Partial least squares structural equation modeling for jamovi: build the model with boxes, evaluate the measurement and structural models, and understand every decision.*
+*Everything a complete PLS-SEM report needs, every result explained — available in the jamovi Library.*
 
 </td>
 </tr>
@@ -317,7 +334,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - **New in 1.2.0:** weighting approaches (PLS-PM, GSCA, SUMCORR, MAXVAR, PCA or unit weights), jackknife standard errors, Mardia's multivariate normality test, construct scores saved to the data, and a PLSpredict benchmark and a model comparison against a competing model.
 - **Added in 1.1.0:** necessary condition analysis (NCA) combined with PLS-SEM (CE-FDH and CR-FDH effect sizes with permutation tests, bottlenecks, ceiling plots and the must-have / should-have reading of each path) and measurement invariance of the reflective constructs as common factors (configural, metric and scalar multigroup CFA with lavaan, next to MICOM).
 - **Teaching, not only computing:** "How to read" guides, an explanation of every choice, applied interpretation, a key findings summary and the equivalent R code, as in the rest of the suite — deterministic and cited, with no AI key needed.
-- Four bundled datasets with source and licence, including simulated learning data in which every option has something to show; every result in **English and Spanish**, following jamovi's language.
+- Four bundled datasets with source and licence, including simulated learning data in which every option has something to show; every result in **English and Spanish**, following jamovi's language; current version [v1.2.0](https://github.com/ArchieJamDev/PLSsemLab/releases/tag/v1.2.0), available in the **jamovi Library**.
 
 *PLSsemLab es un módulo de código abierto para jamovi que lleva el PLS-SEM (modelos de ecuaciones estructurales basados en compuestos) a jamovi. Usa el paquete de R cSEM y reúne, en un solo análisis, todo lo que necesita un informe PLS-SEM completo, desde el modelo de medida hasta la comparación entre grupos.*
 
@@ -329,13 +346,18 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Nuevo en la 1.2.0: enfoques de ponderación (PLS-PM, GSCA, SUMCORR, MAXVAR, PCA o pesos unitarios), errores estándar por jackknife, prueba de normalidad multivariada de Mardia, puntuaciones guardadas en los datos, y una referencia para PLSpredict y una comparación con un modelo competidor.*
 - *Añadido en la 1.1.0: análisis de condición necesaria (NCA) combinado con PLS-SEM (tamaños del efecto CE-FDH y CR-FDH con pruebas de permutación, cuellos de botella, gráficos de techo y la lectura imprescindible / conveniente de cada ruta) e invarianza de medida de los constructos reflectivos como factores comunes (AFC multigrupo configural, métrico y escalar con lavaan, junto a MICOM).*
 - *Enseñar, no solo calcular: guías de "Cómo leer", explicación de cada elección, interpretación aplicada, Resumen de hallazgos y el código R equivalente, como en el resto de la suite; determinista y citado, sin necesidad de una clave de IA.*
-- *Cuatro conjuntos de datos incluidos con fuente y licencia, entre ellos unos datos simulados para aprender en los que cada opción tiene algo que mostrar; cada resultado en inglés y español, siguiendo el idioma de jamovi.*
+- *Cuatro conjuntos de datos incluidos con fuente y licencia, entre ellos unos datos simulados para aprender en los que cada opción tiene algo que mostrar; cada resultado en inglés y español, siguiendo el idioma de jamovi; versión actual [v1.2.0](https://github.com/ArchieJamDev/PLSsemLab/releases/tag/v1.2.0), disponible en la biblioteca de jamovi.*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24259622.svg)](https://doi.org/10.5281/zenodo.24259622)
-[![Status](https://img.shields.io/badge/status-v1.2.0-4A86E0?style=flat-square)](https://github.com/ArchieJamDev/PLSsemLab/releases/tag/v1.2.0)
-[![GitHub](https://img.shields.io/badge/GitHub-ArchieJamDev%2FPLSsemLab-181717?style=flat-square&logo=github)](https://github.com/ArchieJamDev/PLSsemLab)
-![cSEM](https://img.shields.io/badge/cSEM-%E2%89%A5%200.7.1-181717?style=flat-square)
-![PLSsemLab views](https://komarev.com/ghpvc/?username=ArchieJamDev-PLSsemLab&style=flat-square&color=181717&label=PLSsemLab+Views)
+<p>
+  <a href="https://github.com/ArchieJamDev/PLSsemLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
+  <a href="https://github.com/ArchieJamDev/PLSsemLab/releases"><img src="https://img.shields.io/github/v/release/ArchieJamDev/PLSsemLab?label=release&color=4A86E0" alt="Release"></a>
+  <a href="https://doi.org/10.5281/zenodo.24259622"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24259622.svg" alt="DOI (all versions, resolves to the latest)"></a>
+  <img src="https://img.shields.io/badge/cSEM-%E2%89%A5%200.7.1-E6AC40" alt="cSEM ≥ 0.7.1">
+  <img src="https://img.shields.io/badge/jamovi-%E2%89%A5%201.0.8-4A86E0" alt="jamovi ≥ 1.0.8">
+  <img src="https://img.shields.io/badge/jamovi%20Library-available-6B9DE8" alt="Available in the jamovi Library">
+  <a href="https://github.com/ArchieJamDev/PLSsemLab/actions/workflows/jamovi-check.yml"><img src="https://github.com/ArchieJamDev/PLSsemLab/actions/workflows/jamovi-check.yml/badge.svg" alt="CI"></a>
+  <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-PLSsemLab&label=views&color=lightgrey&style=flat" alt="Views">
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/PLSsemLab_demo.gif" width="90%" alt="PLSsemLab demo">
@@ -418,11 +440,15 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Enseñar, no solo calcular: guías de "Cómo leer" e interpretación aplicada en lenguaje sencillo, en español e inglés, siguiendo el idioma de jamovi.*
 - *Dos conjuntos de datos de ejemplo con fuente y licencia: los 12 ítems del CPC-12R (inglés y alemán) y 70 ítems Big Five del IPIP (SPI).*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652634.svg)](https://doi.org/10.5281/zenodo.24652634)
-[![Status](https://img.shields.io/badge/status-v1.0.3-4A86E0?style=flat-square)](https://github.com/ArchieJamDev/ItemSemanticLab/releases/tag/v1.0.3)
-[![GitHub](https://img.shields.io/badge/GitHub-ArchieJamDev%2FItemSemanticLab-181717?style=flat-square&logo=github)](https://github.com/ArchieJamDev/ItemSemanticLab)
-![edgemodelr](https://img.shields.io/badge/edgemodelr-%E2%89%A5%200.7.0-181717?style=flat-square)
-![ItemSemanticLab views](https://komarev.com/ghpvc/?username=ArchieJamDev-ItemSemanticLab&style=flat-square&color=181717&label=ItemSemanticLab+Views)
+<p>
+  <a href="https://github.com/ArchieJamDev/ItemSemanticLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
+  <a href="https://github.com/ArchieJamDev/ItemSemanticLab/releases"><img src="https://img.shields.io/github/v/release/ArchieJamDev/ItemSemanticLab?label=release&color=4A86E0" alt="Release"></a>
+  <a href="https://doi.org/10.5281/zenodo.24652634"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24652634.svg" alt="DOI (all versions, resolves to the latest)"></a>
+  <img src="https://img.shields.io/badge/edgemodelr-%E2%89%A5%200.7.0-E6AC40" alt="edgemodelr ≥ 0.7.0">
+  <img src="https://img.shields.io/badge/jamovi-%E2%89%A5%202.7.0-4A86E0" alt="jamovi ≥ 2.7.0">
+  <a href="https://github.com/ArchieJamDev/ItemSemanticLab/actions/workflows/jamovi-check.yml"><img src="https://github.com/ArchieJamDev/ItemSemanticLab/actions/workflows/jamovi-check.yml/badge.svg" alt="CI"></a>
+  <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-ItemSemanticLab&label=views&color=lightgrey&style=flat" alt="Views">
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/ItemSemanticLab_demo.gif" width="90%" alt="ItemSemanticLab demo">
