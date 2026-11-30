@@ -318,6 +318,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 <td>
 
 *Partial least squares structural equation modeling for jamovi: build the model with boxes, evaluate the measurement and structural models, and understand every decision.*
+*Everything a complete PLS-SEM report needs, every result explained — available in the jamovi Library.*
 
 </td>
 </tr>
@@ -333,7 +334,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - **New in 1.2.0:** weighting approaches (PLS-PM, GSCA, SUMCORR, MAXVAR, PCA or unit weights), jackknife standard errors, Mardia's multivariate normality test, construct scores saved to the data, and a PLSpredict benchmark and a model comparison against a competing model.
 - **Added in 1.1.0:** necessary condition analysis (NCA) combined with PLS-SEM (CE-FDH and CR-FDH effect sizes with permutation tests, bottlenecks, ceiling plots and the must-have / should-have reading of each path) and measurement invariance of the reflective constructs as common factors (configural, metric and scalar multigroup CFA with lavaan, next to MICOM).
 - **Teaching, not only computing:** "How to read" guides, an explanation of every choice, applied interpretation, a key findings summary and the equivalent R code, as in the rest of the suite — deterministic and cited, with no AI key needed.
-- Four bundled datasets with source and licence, including simulated learning data in which every option has something to show; every result in **English and Spanish**, following jamovi's language.
+- Four bundled datasets with source and licence, including simulated learning data in which every option has something to show; every result in **English and Spanish**, following jamovi's language; current version [v1.2.0](https://github.com/ArchieJamDev/PLSsemLab/releases/tag/v1.2.0), available in the **jamovi Library**.
 
 *PLSsemLab es un módulo de código abierto para jamovi que lleva el PLS-SEM (modelos de ecuaciones estructurales basados en compuestos) a jamovi. Usa el paquete de R cSEM y reúne, en un solo análisis, todo lo que necesita un informe PLS-SEM completo, desde el modelo de medida hasta la comparación entre grupos.*
 
@@ -345,7 +346,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Nuevo en la 1.2.0: enfoques de ponderación (PLS-PM, GSCA, SUMCORR, MAXVAR, PCA o pesos unitarios), errores estándar por jackknife, prueba de normalidad multivariada de Mardia, puntuaciones guardadas en los datos, y una referencia para PLSpredict y una comparación con un modelo competidor.*
 - *Añadido en la 1.1.0: análisis de condición necesaria (NCA) combinado con PLS-SEM (tamaños del efecto CE-FDH y CR-FDH con pruebas de permutación, cuellos de botella, gráficos de techo y la lectura imprescindible / conveniente de cada ruta) e invarianza de medida de los constructos reflectivos como factores comunes (AFC multigrupo configural, métrico y escalar con lavaan, junto a MICOM).*
 - *Enseñar, no solo calcular: guías de "Cómo leer", explicación de cada elección, interpretación aplicada, Resumen de hallazgos y el código R equivalente, como en el resto de la suite; determinista y citado, sin necesidad de una clave de IA.*
-- *Cuatro conjuntos de datos incluidos con fuente y licencia, entre ellos unos datos simulados para aprender en los que cada opción tiene algo que mostrar; cada resultado en inglés y español, siguiendo el idioma de jamovi.*
+- *Cuatro conjuntos de datos incluidos con fuente y licencia, entre ellos unos datos simulados para aprender en los que cada opción tiene algo que mostrar; cada resultado en inglés y español, siguiendo el idioma de jamovi; versión actual [v1.2.0](https://github.com/ArchieJamDev/PLSsemLab/releases/tag/v1.2.0), disponible en la biblioteca de jamovi.*
 
 <p>
   <a href="https://github.com/ArchieJamDev/PLSsemLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
@@ -353,6 +354,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
   <a href="https://doi.org/10.5281/zenodo.24259622"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24259622.svg" alt="DOI (all versions, resolves to the latest)"></a>
   <img src="https://img.shields.io/badge/cSEM-%E2%89%A5%200.7.1-E6AC40" alt="cSEM ≥ 0.7.1">
   <img src="https://img.shields.io/badge/jamovi-%E2%89%A5%201.0.8-4A86E0" alt="jamovi ≥ 1.0.8">
+  <img src="https://img.shields.io/badge/jamovi%20Library-available-6B9DE8" alt="Available in the jamovi Library">
   <a href="https://github.com/ArchieJamDev/PLSsemLab/actions/workflows/jamovi-check.yml"><img src="https://github.com/ArchieJamDev/PLSsemLab/actions/workflows/jamovi-check.yml/badge.svg" alt="CI"></a>
   <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-PLSsemLab&label=views&color=lightgrey&style=flat" alt="Views">
 </p>
