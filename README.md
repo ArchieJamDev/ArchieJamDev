@@ -63,6 +63,8 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 | **PLSsemLab** | ✅ In the jamovi Library / En la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/PLSsemLab) · [Zenodo](https://doi.org/10.5281/zenodo.24259622) |
 | **FiabilityLab** | 📦 Archived in Zenodo / Archivado en Zenodo | [GitHub](https://github.com/ArchieJamDev/FiabilityLab) · [Zenodo](https://doi.org/10.5281/zenodo.22682200) |
 | **ItemSemanticLab** | 📦 Archived in Zenodo / Archivado en Zenodo | [GitHub](https://github.com/ArchieJamDev/ItemSemanticLab) · [Zenodo](https://doi.org/10.5281/zenodo.24652634) |
+---
+**Tip / Consejo:** In the jamovi library there is no individual link per module — search for the exact module name in the left column (e.g. AssumptionsLab), or search “Lab” to see the four modules together. Inside jamovi the library lists modules in order of arrival, not alphabetically, so knowing the exact name helps you find them. / En la biblioteca de jamovi no hay un enlace individual por módulo: busca el nombre exacto de la columna de la izquierda (p. ej. AssumptionsLab), o busca «Lab» para ver los cuatro módulos juntos. Dentro de jamovi la biblioteca los muestra por orden de llegada, no alfabético, así que conocer el nombre exact o ayuda a encontrarlos.
 
 **More / Más:** 🌐 [imetric.es](https://imetric.es) · 📚 [jamovi modules](https://www.jamovi.org/modules.html) · 🆔 [ORCID 0000-0002-7014-7513](https://orcid.org/0000-0002-7014-7513) · 🎓 [Google Scholar](https://scholar.google.es/citations?user=BPIO_EwAAAAJ)
 
