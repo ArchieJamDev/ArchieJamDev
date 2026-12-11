@@ -49,6 +49,27 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 
 ---
 
+### Install from the jamovi Library / Instalar desde la biblioteca de jamovi
+
+**English:** The easiest way to use these modules is inside jamovi: click **Modules (+) → jamovi library**, search for the module name and click **Install**. No restart is needed. Four modules are already in the official jamovi library. The other two are archived in Zenodo and can be sideloaded from their GitHub releases.
+
+**Español:** La forma más fácil de usar estos módulos es dentro de jamovi: haz clic en **Módulos (+) → biblioteca de jamovi**, busca el nombre del módulo y pulsa **Instalar**. No hace falta reiniciar. Cuatro módulos ya están en la biblioteca oficial de jamovi. Los otros dos están archivados en Zenodo y se pueden instalar desde sus releases en GitHub.
+
+| Module / Módulo | Status / Estado | Links / Enlaces |
+|---|---|---|
+| **AssumptionsLab** | ✅ In the jamovi Library since 3 Dec 2026 / En la biblioteca de jamovi desde el 3 dic 2026 | [GitHub](https://github.com/ArchieJamDev/AssumptionsLab) · [Zenodo](https://doi.org/10.5281/zenodo.22209135) |
+| **EGAnetLab** | ✅ In the jamovi Library / En la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/EGAnetLab) · [Zenodo](https://doi.org/10.5281/zenodo.23886111) |
+| **MokkenLab** | ✅ In the jamovi Library / En la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/MokkenLab) · [Zenodo](https://doi.org/10.5281/zenodo.23955263) |
+| **PLSsemLab** | ✅ In the jamovi Library / En la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/PLSsemLab) · [Zenodo](https://doi.org/10.5281/zenodo.24259622) |
+| **FiabilityLab** | 📦 Archived in Zenodo / Archivado en Zenodo | [GitHub](https://github.com/ArchieJamDev/FiabilityLab) · [Zenodo](https://doi.org/10.5281/zenodo.22682200) |
+| **ItemSemanticLab** | 📦 Archived in Zenodo / Archivado en Zenodo | [GitHub](https://github.com/ArchieJamDev/ItemSemanticLab) · [Zenodo](https://doi.org/10.5281/zenodo.24652634) |
+
+**More / Más:** 🌐 [imetric.es](https://imetric.es) · 📚 [jamovi modules](https://www.jamovi.org/modules.html) · 🆔 [ORCID 0000-0002-7014-7513](https://orcid.org/0000-0002-7014-7513) · 🎓 [Google Scholar](https://scholar.google.es/citations?user=BPIO_EwAAAAJ)
+
+**Publications in review / Publicaciones en revisión:** Four manuscripts about these modules are currently under review at *Behavior Research Methods* (BRM): tutorials on EGAnetLab and MokkenLab, a simulation and real-data guide on Chatterjee's ξ, and the FiabilityLab discordance-panel workflow. / Cuatro manuscritos sobre estos módulos están actualmente en revisión en *Behavior Research Methods* (BRM).
+
+---
+
 <table>
 <tr>
 <td>
