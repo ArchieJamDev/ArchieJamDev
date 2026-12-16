@@ -443,32 +443,32 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 </tr>
 </table>
 
-**ItemSemanticLab** is an open-source jamovi module that computes the semantic similarity of the items of a scale with sentence-embedding models that run on your own computer, and relates it to the residual correlations of a confirmatory factor analysis (local dependence) and to differential item functioning (DIF). It uses the [edgemodelr](https://cran.r-project.org/package=edgemodelr) R package and GGUF models.
+**ItemSemanticLab** is an open-source jamovi module that computes the semantic similarity of the items of a scale with a sentence-embedding model that runs on your own computer, compares the items with the definitions of their constructs, and relates the similarity to the residual correlations of a confirmatory factor analysis (local dependence) and to differential item functioning (DIF). Version 1.3.1 ([DOI 10.5281/zenodo.25280663](https://doi.org/10.5281/zenodo.25280663)) is the version submitted to the jamovi Library.
 
-- **Semantic similarity within a scale:** item × item similarity matrix, heat map, dendrogram, network of the items and the most similar pairs.
-- **Local models, no API key:** four multilingual embedding models (126 MB to 605 MB) are downloaded once to your computer; no text leaves it. It needs the desktop version of jamovi and cannot be used in the cloud.
-- **One model against another:** agreement between two models (Spearman correlation of the pair similarities, and the most similar item of each item in both models).
-- **Link with the answers:** residual correlations of a confirmatory factor model (lavaan) and DIF of every item, next to the semantic similarity; a model diagram with residuals and similarity and a plot of similarity against residual correlation.
-- **Between language versions:** similarity between two versions of the same items and of each item with its translation.
-- **Teaching, not only computing:** "How to read" guides and an applied interpretation in plain language, in **English and Spanish**, following jamovi's language.
-- Two bundled example datasets with source and licence: the 12 items of the CPC-12R (English and German) and 70 IPIP Big Five items (SPI).
+- **Semantic similarity within a scale:** item × item cosine matrix, heat map, dendrogram, most similar pairs with their shared words, atypical items, groups of items at a cutoff and similarity within and between factors.
+- **Construct definitions:** construct anchors on the network of the items, item-definition similarity, a semantic confusion matrix, candidates for misassignment, coverage of the facets of each definition and discrimination between definitions, with checks of length and language.
+- **Membership judgement by NLI (optional, off by default):** a natural language inference model reads each item against the facets of the definitions and says whether it implies or contradicts them; evidence about the text, not about validity.
+- **Link with the answers:** residual correlations of a confirmatory factor model (lavaan) against the similarity, DIF of every item, an optional semantic factor analysis, a model diagram with residuals and similarity, and a plot of similarity against residual correlation.
+- **Included models, nothing downloaded:** the embedding model multilingual-e5-small and the NLI model multilingual MiniLMv2 mnli-xnli are part of the module (one GGUF file of 96.4 MB each, run with the [edgemodelr](https://cran.r-project.org/package=edgemodelr) R package); it works offline, no text leaves your computer and there is no API key. It needs the desktop version of jamovi (28.14 or later).
+- **Report:** warnings that appear only when the data call for them, key findings, applied interpretation, a Method paragraph and a reproducibility record with the equivalent R code; optional teaching guides, off by default, each headed *Guide: ...*; in **English and Spanish**, following jamovi's language.
+- Example datasets with source and licence: the 12 items of the CPC-12R (English and German), the 25 IPIP Big Five items of the BFI with 2800 real responses, and 70 IPIP Big Five items (SPI).
 
-*ItemSemanticLab es un módulo de código abierto para jamovi que calcula la similitud semántica de los ítems de una escala con modelos de incrustación de oraciones que corren en tu propia computadora, y la relaciona con las correlaciones residuales de un análisis factorial confirmatorio (dependencia local) y con el funcionamiento diferencial de los ítems (DIF). Usa el paquete de R edgemodelr y modelos GGUF.*
+*ItemSemanticLab es un módulo de código abierto para jamovi que calcula la similitud semántica de los ítems de una escala con un modelo de incrustación de oraciones que corre en tu propia computadora, compara los ítems con las definiciones de sus constructos y relaciona la similitud con las correlaciones residuales de un análisis factorial confirmatorio (dependencia local) y con el funcionamiento diferencial de los ítems (DIF). La versión 1.3.1 ([DOI 10.5281/zenodo.25280663](https://doi.org/10.5281/zenodo.25280663)) es la enviada a la biblioteca de jamovi.*
 
-- *Similitud semántica dentro de una escala: matriz de similitud ítem × ítem, mapa de calor, dendrograma, red de los ítems y los pares más parecidos.*
-- *Modelos locales, sin clave de API: cuatro modelos de incrustación multilingües (de 126 MB a 605 MB) se descargan una sola vez a tu computadora; ningún texto sale de tu equipo. Requiere la versión de escritorio de jamovi y no funciona en la nube.*
-- *Un modelo frente a otro: acuerdo entre dos modelos (correlación de Spearman de las similitudes de los pares y el ítem más parecido de cada ítem en ambos modelos).*
-- *Vínculo con las respuestas: correlaciones residuales de un modelo factorial confirmatorio (lavaan) y DIF de cada ítem, junto a la similitud semántica; diagrama del modelo con residuos y similitud y gráfico de la similitud frente a la correlación residual.*
-- *Entre versiones en dos idiomas: similitud entre dos versiones de los mismos ítems y de cada ítem con su traducción.*
-- *Enseñar, no solo calcular: guías de "Cómo leer" e interpretación aplicada en lenguaje sencillo, en español e inglés, siguiendo el idioma de jamovi.*
-- *Dos conjuntos de datos de ejemplo con fuente y licencia: los 12 ítems del CPC-12R (inglés y alemán) y 70 ítems Big Five del IPIP (SPI).*
+- *Similitud semántica dentro de una escala: matriz de cosenos ítem × ítem, mapa de calor, dendrograma, pares más parecidos con sus palabras compartidas, ítems atípicos, grupos de ítems a un punto de corte y similitud dentro y entre factores.*
+- *Definiciones de los constructos: anclas de constructo en la red de los ítems, similitud ítem-definición, matriz de confusión semántica, candidatos a mala asignación, cobertura de las facetas de cada definición y discriminación entre definiciones, con comprobaciones de longitud e idioma.*
+- *Juicio de pertenencia por NLI (opcional, apagado por defecto): un modelo de inferencia en lenguaje natural lee cada ítem junto a las facetas de las definiciones y dice si las implica o las contradice; es evidencia sobre el texto, no sobre la validez.*
+- *Vínculo con las respuestas: correlaciones residuales de un modelo factorial confirmatorio (lavaan) frente a la similitud, DIF de cada ítem, un análisis factorial semántico opcional, diagrama del modelo con residuos y similitud y gráfico de la similitud frente a la correlación residual.*
+- *Modelos incluidos, nada se descarga: el modelo de incrustaciones multilingual-e5-small y el modelo NLI MiniLMv2 multilingüe mnli-xnli forman parte del módulo (un archivo GGUF de 96,4 MB cada uno, ejecutado con el paquete de R edgemodelr); funciona sin conexión, ningún texto sale de tu equipo y no hace falta clave de API. Requiere la versión de escritorio de jamovi (28.14 o posterior).*
+- *Informe: advertencias que aparecen solo cuando los datos lo piden, hallazgos clave, interpretación aplicada, párrafo de Método y registro de reproducibilidad con el código R equivalente; guías pedagógicas opcionales, apagadas por defecto, cada una con el título «Guía: …»; en español e inglés, siguiendo el idioma de jamovi.*
+- *Conjuntos de datos de ejemplo con fuente y licencia: los 12 ítems del CPC-12R (inglés y alemán), los 25 ítems Big Five del IPIP del BFI con 2800 respuestas reales y 70 ítems Big Five del IPIP (SPI).*
 
 <p>
   <a href="https://github.com/ArchieJamDev/ItemSemanticLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
   <a href="https://github.com/ArchieJamDev/ItemSemanticLab/releases"><img src="https://img.shields.io/github/v/release/ArchieJamDev/ItemSemanticLab?label=release&color=4A86E0" alt="Release"></a>
   <a href="https://doi.org/10.5281/zenodo.24652634"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24652634.svg" alt="DOI (all versions, resolves to the latest)"></a>
   <img src="https://img.shields.io/badge/edgemodelr-%E2%89%A5%200.7.0-E6AC40" alt="edgemodelr ≥ 0.7.0">
-  <img src="https://img.shields.io/badge/jamovi-%E2%89%A5%202.7.0-4A86E0" alt="jamovi ≥ 2.7.0">
+  <img src="https://img.shields.io/badge/jamovi-%E2%89%A5%2028.14-4A86E0" alt="jamovi ≥ 28.14">
   <a href="https://github.com/ArchieJamDev/ItemSemanticLab/actions/workflows/jamovi-check.yml"><img src="https://github.com/ArchieJamDev/ItemSemanticLab/actions/workflows/jamovi-check.yml/badge.svg" alt="CI"></a>
   <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-ItemSemanticLab&label=views&color=lightgrey&style=flat" alt="Views">
 </p>
