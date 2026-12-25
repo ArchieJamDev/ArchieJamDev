@@ -11,9 +11,9 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
  <a href="https://orcid.org/0000-0002-7014-7513">
-    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID">
-   <a href="https://imetric.es">
-    <img src="https://img.shields.io/badge/Web-imetric.es-0091EA?style=flat-square&logo=google-chrome&logoColor=white" alt="Web">
+    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://imetric.es">
+    <img src="https://img.shields.io/badge/Web-imetric.es-0091EA?style=flat-square&logo=google-chrome&logoColor=white" alt="Web"></a>
 </p>
 
 
@@ -51,20 +51,20 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 
 ### Install from the jamovi Library / Instalar desde la biblioteca de jamovi
 
-**English:** The easiest way to use these modules is inside jamovi: click **Modules (+) → jamovi library**, search for the module name and click **Install**. No restart is needed. Four modules are already in the official jamovi library. The other two are archived in Zenodo and can be sideloaded from their GitHub releases.
+**English:** The easiest way to use these modules is inside jamovi: click **Modules (+) → jamovi library**, search for the module name and click **Install**. A first installation needs no restart; after updating a module, restart jamovi so that it runs the new version. Four modules are already in the official jamovi library. The other two are archived in Zenodo; until they are in the library, their GitHub pages explain how to install them.
 
-**Español:** La forma más fácil de usar estos módulos es dentro de jamovi: haz clic en **Módulos (+) → biblioteca de jamovi**, busca el nombre del módulo y pulsa **Instalar**. No hace falta reiniciar. Cuatro módulos ya están en la biblioteca oficial de jamovi. Los otros dos están archivados en Zenodo y se pueden instalar desde sus releases en GitHub.
+**Español:** La forma más fácil de usar estos módulos es dentro de jamovi: haz clic en **Módulos (+) → biblioteca de jamovi**, busca el nombre del módulo y pulsa **Instalar**. La primera instalación no requiere reiniciar; al actualizar un módulo, reinicia jamovi para que use la versión nueva. Cuatro módulos ya están en la biblioteca oficial de jamovi. Los otros dos están archivados en Zenodo; mientras no estén en la biblioteca, sus páginas de GitHub explican cómo instalarlos.
 
 | Module / Módulo | Status / Estado | Links / Enlaces |
 |---|---|---|
 | **AssumptionsLab** | ✅ In the jamovi Library since 3 Dec 2026 / En la biblioteca de jamovi desde el 3 dic 2026 | [GitHub](https://github.com/ArchieJamDev/AssumptionsLab) · [Zenodo](https://doi.org/10.5281/zenodo.22209135) |
 | **EGAnetLab** | ✅ In the jamovi Library / En la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/EGAnetLab) · [Zenodo](https://doi.org/10.5281/zenodo.23886111) |
 | **MokkenLab** | ✅ In the jamovi Library / En la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/MokkenLab) · [Zenodo](https://doi.org/10.5281/zenodo.23955263) |
-| **PLSsemLab** | ✅ In the jamovi Library; latest release 1.3.1 / En la biblioteca de jamovi; última versión 1.3.1 | [GitHub](https://github.com/ArchieJamDev/PLSsemLab) · [Zenodo](https://doi.org/10.5281/zenodo.24259622) |
+| **PLSsemLab** | ✅ In the jamovi Library; latest release 1.3.1, submitted as an update / En la biblioteca de jamovi; última versión 1.3.1, enviada como actualización | [GitHub](https://github.com/ArchieJamDev/PLSsemLab) · [Zenodo](https://doi.org/10.5281/zenodo.24259622) |
 | **FiabilityLab** | 📦 Archived in Zenodo / Archivado en Zenodo | [GitHub](https://github.com/ArchieJamDev/FiabilityLab) · [Zenodo](https://doi.org/10.5281/zenodo.22682200) |
 | **ItemSemanticLab** | 📦 Archived in Zenodo; 1.3.1 submitted to the jamovi Library / Archivado en Zenodo; 1.3.1 enviada a la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ItemSemanticLab) · [Zenodo](https://doi.org/10.5281/zenodo.24652634) |
 ---
-**Tip / Consejo:** In the jamovi library there is no individual link per module — search for the exact module name in the left column (e.g. AssumptionsLab), or search “Lab” to see the four modules together. Inside jamovi the library lists modules in order of arrival, not alphabetically, so knowing the exact name helps you find them. / En la biblioteca de jamovi no hay un enlace individual por módulo: busca el nombre exacto de la columna de la izquierda (p. ej. AssumptionsLab), o busca «Lab» para ver los cuatro módulos juntos. Dentro de jamovi la biblioteca los muestra por orden de llegada, no alfabético, así que conocer el nombre exact o ayuda a encontrarlos.
+**Tip / Consejo:** In the jamovi library there is no individual link per module — search for the exact module name in the left column (e.g. AssumptionsLab), or search “Lab” to see the four modules together. Inside jamovi the library lists modules in order of arrival, not alphabetically, so knowing the exact name helps you find them. / En la biblioteca de jamovi no hay un enlace individual por módulo: busca el nombre exacto de la columna de la izquierda (p. ej. AssumptionsLab), o busca «Lab» para ver los cuatro módulos juntos. Dentro de jamovi la biblioteca los muestra por orden de llegada, no alfabético, así que conocer el nombre exacto ayuda a encontrarlos.
 
 **More / Más:** 🌐 [imetric.es](https://imetric.es) · 📚 [jamovi modules](https://www.jamovi.org/modules.html) · 🆔 [ORCID 0000-0002-7014-7513](https://orcid.org/0000-0002-7014-7513) · 🎓 [Google Scholar](https://scholar.google.es/citations?user=BPIO_EwAAAAJ)
 
@@ -357,7 +357,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - **Measurement model:** PLS and consistent PLS; reliability (alpha, rho_A, rho_C), AVE, HTMT and HTMT2 with bootstrap intervals, Fornell-Larcker, indicator VIF; continuous or ordinal indicators.
 - **Structural model:** paths, R², f², VIF, direct, indirect and total effects, with a fast blockwise bootstrap (cancellable, visible seed); path diagram with moderations drawn on the path they moderate.
 - **Complex models:** higher-order constructs (disjoint two-stage approach) and two-way interactions with simple slopes, floodlight and Johnson-Neyman.
-- **Fit, prediction and more:** bootstrap test of overall model fit (SRMR, d_G, d_L) with decision and reading; PLSpredict, CVPAT, mediation, importance-performance map (IPMA); multigroup analysis with MICOM, PLS-MGA and permutation tests.
+- **Fit, prediction and more:** bootstrap test of overall model fit (SRMR, d_G, d_L, d_ML) with decision and reading; PLSpredict, CVPAT, mediation, importance-performance map (IPMA); multigroup analysis with MICOM, PLS-MGA and permutation tests.
 - **New in 1.3.1:** corrected reading of negative relationships (the bootstrap bound of the HTMT, IPMA and NCA), a path diagram whose paths never run over the indicators, and more cautious readings of IPMA and MICOM.
 - **Added in 1.3.0:** *Key Findings* opens by saying whether the paths can be interpreted and names the uncertainties (paths close to the limit, the size of path the sample can detect, borderline HTMT pairs); a clearer path diagram, with optional color for the significant paths and line width that follows the coefficient; no empty tables or plots, with a notice that says why a section does not apply; and an *Explanations* switch for a compact report. It needs jamovi 28.14 or later.
 - **Added in 1.2.0:** weighting approaches (PLS-PM, GSCA, SUMCORR, MAXVAR, PCA or unit weights), jackknife standard errors, Mardia's multivariate normality test, construct scores saved to the data, and a PLSpredict benchmark and a model comparison against a competing model.
@@ -371,7 +371,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Modelo de medida: PLS y PLS consistente; fiabilidad (alfa, rho_A, rho_C), AVE, HTMT y HTMT2 con intervalos bootstrap, Fornell-Larcker, VIF de indicadores; indicadores continuos u ordinales.*
 - *Modelo estructural: rutas, R², f², VIF, efectos directos, indirectos y totales, con un bootstrap rápido por bloques (cancelable, semilla visible); diagrama de rutas con las moderaciones dibujadas sobre la ruta que moderan.*
 - *Modelos complejos: constructos de orden superior (enfoque disjunto en dos etapas) e interacciones de dos vías con pendientes simples, floodlight y Johnson-Neyman.*
-- *Ajuste, predicción y más: prueba bootstrap del ajuste global (SRMR, d_G, d_L) con decisión y lectura; PLSpredict, CVPAT, mediación, mapa de importancia-desempeño (IPMA); análisis multigrupo con MICOM, PLS-MGA y pruebas de permutación.*
+- *Ajuste, predicción y más: prueba bootstrap del ajuste global (SRMR, d_G, d_L, d_ML) con decisión y lectura; PLSpredict, CVPAT, mediación, mapa de importancia-desempeño (IPMA); análisis multigrupo con MICOM, PLS-MGA y pruebas de permutación.*
 - *Nuevo en la 1.3.1: lectura corregida de las relaciones negativas (el límite bootstrap del HTMT, el IPMA y el NCA), un diagrama cuyas rutas nunca pasan por encima de los indicadores y lecturas más prudentes del IPMA y de MICOM.*
 - *Añadido en la 1.3.0: los hallazgos clave abren diciendo si las rutas se pueden interpretar y nombran las incertidumbres (rutas cercanas al límite, tamaño de ruta que la muestra puede detectar, pares HTMT dudosos); un diagrama de rutas más claro, con color opcional para las rutas significativas y grosor de línea acorde con el coeficiente; sin tablas ni gráficos vacíos, con un aviso que dice por qué una sección no aplica; y una casilla de Explicaciones para un informe compacto. Requiere jamovi 28.14 o posterior.*
 - *Añadido en la 1.2.0: enfoques de ponderación (PLS-PM, GSCA, SUMCORR, MAXVAR, PCA o pesos unitarios), errores estándar por jackknife, prueba de normalidad multivariada de Mardia, puntuaciones guardadas en los datos, y una referencia para PLSpredict y una comparación con un modelo competidor.*
