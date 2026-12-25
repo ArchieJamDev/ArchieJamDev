@@ -528,7 +528,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 > **Status: prototype 0.1.0.** It declares and checks the design. It does **not** estimate Thurstonian models or give scores yet, and it is not in the jamovi Library.
 
 - **No syntax to type:** each statement is dragged to its trait, as positive or reverse-keyed, and the blocks of three are generated in order or chosen by hand.
-- **Checks before any model:** each block is checked against the declaration and against the ranks in the data (strict order, ties and incomplete rows).
+- **Checks before any model:** each block is checked against the declaration and against the ranks in the data (strict order, ties and incomplete rows). A statement forgotten in the traits is marked and does not shift the other blocks.
 - **The design, drawn:** a block map shows which statements were ranked together, and a comparison matrix shows which statements and traits are never compared.
 - **Teaching, not only computing:** key findings, a cited interpretation of what linking the blocks and the direction of the statements mean for the scores, and the R code that declares the same design for the [ThurMod](https://CRAN.R-project.org/package=ThurMod) package.
 - **Checked:** the design calculations match ThurMod's in 200 random designs, and the prototype has been used in jamovi 28.21 for Windows with the bundled example, a simulated questionnaire of 30 statements, three traits and 1000 persons.
@@ -539,7 +539,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 
 - *Estado: prototipo 0.1.0. Declara y revisa el diseño; todavía no estima modelos thurstonianos ni da puntuaciones, y no está en la biblioteca de jamovi.*
 - *Sin escribir sintaxis: cada afirmación se arrastra a su rasgo, como positiva o inversa, y los bloques de tres se generan en orden o se eligen a mano.*
-- *Comprobaciones antes de cualquier modelo: cada bloque se contrasta con lo declarado y con los rangos de los datos (orden estricto, empates y filas incompletas).*
+- *Comprobaciones antes de cualquier modelo: cada bloque se contrasta con lo declarado y con los rangos de los datos (orden estricto, empates y filas incompletas). Una afirmación olvidada en los rasgos queda señalada y no desplaza los demás bloques.*
 - *El diseño, dibujado: un mapa de bloques muestra qué afirmaciones se ordenaron juntas, y una matriz de comparaciones muestra qué afirmaciones y rasgos nunca se comparan.*
 - *Enseñar, no solo calcular: hallazgos clave, una interpretación con sus fuentes de lo que el enlace entre bloques y la dirección de las afirmaciones suponen para las puntuaciones, y el código R que declara el mismo diseño para el paquete ThurMod.*
 - *Comprobado: los cálculos del diseño coinciden con los de ThurMod en 200 diseños aleatorios, y el prototipo se ha usado en jamovi 28.21 para Windows con el ejemplo incluido, un cuestionario simulado de 30 afirmaciones, tres rasgos y 1000 personas.*
@@ -551,6 +551,26 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
   <img src="https://img.shields.io/badge/status-prototype%200.1.0-E6AC40" alt="Status: prototype 0.1.0">
   <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-ThurstoneLab&label=views&color=lightgrey&style=flat" alt="Views">
 </p>
+
+<details>
+<summary><strong>📸 Ver capturas de ThurstoneLab</strong></summary>
+
+<div align="center">
+  <table width="100%" style="border: none; border-collapse: collapse;">
+    <tr>
+      <td align="center" width="50%" style="border: none;">
+        <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/thurstonelab-design.png" width="75%" loading="lazy" alt="Rasgos, bloques y revisión">
+        <p><em>Rasgos, bloques de tres y revisión del diseño</em></p>
+      </td>
+      <td align="center" width="50%" style="border: none;">
+        <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/thurstonelab-block-map.png" width="75%" loading="lazy" alt="Mapa de bloques">
+        <p><em>Mapa de bloques</em></p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+</details>
 
 ---
 
