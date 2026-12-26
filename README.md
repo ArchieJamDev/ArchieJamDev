@@ -542,6 +542,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - **Precision and groups:** the error along each trait, invariance, differential item functioning and differences in the traits.
 - **Planning:** reachable reliability, sample size and block size by simulation, and the model written for Mplus as text.
 - **Teaching, not only computing:** interpretations of your own numbers, help for each table and plot, a methods paragraph and the equivalent R code.
+- **Example data:** two simulated datasets and four real ones (HEXACO-60 in blocks of three) in the Data Library.
 - **Checked:** against ThurMod and lavaan, with simulated data and with public responses to a HEXACO-60 questionnaire in blocks of three (Li et al., 2025).
 - Interface and report in **English and Spanish**, following jamovi's language.
 - **Current limits:** one block size per analysis, no norms or cut-off scores, and group comparison only with complete ranks.
@@ -558,6 +559,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Precisión y grupos: el error a lo largo de cada rasgo, invarianza, funcionamiento diferencial y diferencias en los rasgos.*
 - *Planificación: fiabilidad alcanzable, tamaño de muestra y tamaño de bloque por simulación, y el modelo escrito para Mplus como texto.*
 - *Enseñar, no solo calcular: interpretaciones con sus propios números, ayuda para cada tabla y gráfico, un párrafo de métodos y el código R equivalente.*
+- *Datos de ejemplo: dos conjuntos simulados y cuatro reales (HEXACO-60 en bloques de tres) en la biblioteca de datos.*
 - *Comprobado: frente a ThurMod y lavaan, con datos simulados y con las respuestas públicas a un cuestionario HEXACO-60 en bloques de tres (Li et al., 2025).*
 - *Interfaz e informe en inglés y español, siguiendo el idioma de jamovi.*
 - *Límites actuales: un solo tamaño de bloque por análisis, sin baremos ni puntos de corte, y comparación entre grupos solo con rangos completos.*
@@ -591,6 +593,16 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
       <td align="center" width="50%" style="border: none;">
         <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/thurstonelab-scores.png" width="75%" loading="lazy" alt="Puntuaciones por rasgo">
         <p><em>Puntuaciones por rasgo, con su precisión</em></p>
+      </td>
+      <td align="center" width="50%" valign="top" style="border: none;">
+        <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/thurstonelab-simulation.png" width="75%" loading="lazy" alt="Resultados por tamaño de muestra">
+        <p><em>Simulación: resultados por tamaño de muestra</em></p>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%" valign="top" style="border: none;">
+        <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/thurstonelab-designs.png" width="75%" loading="lazy" alt="Comparación de diseños">
+        <p><em>Simulación: comparación de diseños</em></p>
       </td>
       <td style="border: none;"></td>
     </tr>
