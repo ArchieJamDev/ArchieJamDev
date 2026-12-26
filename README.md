@@ -562,6 +562,10 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
   <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-ThurstoneLab&label=views&color=lightgrey&style=flat" alt="Views">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/ThurstoneLab_demo.gif" width="90%" alt="ThurstoneLab demo">
+</p>
+
 <details>
 <summary><strong>📸 Ver capturas de ThurstoneLab</strong></summary>
 
