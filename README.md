@@ -55,9 +55,9 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 
 ### Install from the jamovi Library / Instalar desde la biblioteca de jamovi
 
-**English:** The easiest way to use these modules is inside jamovi: click **Modules (+) → jamovi library**, search for the module name and click **Install**. A first installation needs no restart; after updating a module, restart jamovi so that it runs the new version. Four modules are already in the official jamovi library. Two more are archived in Zenodo; until they are in the library, their GitHub pages explain how to install them. ThurstoneLab is a prototype in development: it is not in the library or in Zenodo yet.
+**English:** The easiest way to use these modules is inside jamovi: click **Modules (+) → jamovi library**, search for the module name and click **Install**. A first installation needs no restart; after updating a module, restart jamovi so that it runs the new version. Four modules are already in the official jamovi library. Two more are archived in Zenodo; until they are in the library, their GitHub pages explain how to install them. ThurstoneLab is in development: it is not in the library or in Zenodo yet.
 
-**Español:** La forma más fácil de usar estos módulos es dentro de jamovi: haz clic en **Módulos (+) → biblioteca de jamovi**, busca el nombre del módulo y pulsa **Instalar**. La primera instalación no requiere reiniciar; al actualizar un módulo, reinicia jamovi para que use la versión nueva. Cuatro módulos ya están en la biblioteca oficial de jamovi. Otros dos están archivados en Zenodo; mientras no estén en la biblioteca, sus páginas de GitHub explican cómo instalarlos. ThurstoneLab es un prototipo en desarrollo: todavía no está en la biblioteca ni en Zenodo.
+**Español:** La forma más fácil de usar estos módulos es dentro de jamovi: haz clic en **Módulos (+) → biblioteca de jamovi**, busca el nombre del módulo y pulsa **Instalar**. La primera instalación no requiere reiniciar; al actualizar un módulo, reinicia jamovi para que use la versión nueva. Cuatro módulos ya están en la biblioteca oficial de jamovi. Otros dos están archivados en Zenodo; mientras no estén en la biblioteca, sus páginas de GitHub explican cómo instalarlos. ThurstoneLab está en desarrollo: todavía no está en la biblioteca ni en Zenodo.
 
 | Module / Módulo | Status / Estado | Links / Enlaces |
 |---|---|---|
@@ -67,7 +67,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 | **PLSsemLab** | ✅ In the jamovi Library; latest release 1.3.1, submitted as an update / En la biblioteca de jamovi; última versión 1.3.1, enviada como actualización | [GitHub](https://github.com/ArchieJamDev/PLSsemLab) · [Zenodo](https://doi.org/10.5281/zenodo.24259622) |
 | **FiabilityLab** | 📦 Archived in Zenodo / Archivado en Zenodo | [GitHub](https://github.com/ArchieJamDev/FiabilityLab) · [Zenodo](https://doi.org/10.5281/zenodo.22682200) |
 | **ItemSemanticLab** | 📦 Archived in Zenodo; 1.3.1 submitted to the jamovi Library / Archivado en Zenodo; 1.3.1 enviada a la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ItemSemanticLab) · [Zenodo](https://doi.org/10.5281/zenodo.24652634) |
-| **ThurstoneLab** | 🧪 Prototype 0.2.0, in development; not in the jamovi Library yet / Prototipo 0.2.0, en desarrollo; todavía no está en la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ThurstoneLab) |
+| **ThurstoneLab** | 🧪 Version 1.1.0, unreleased; not in the jamovi Library yet / Versión 1.1.0, sin publicar; todavía no está en la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ThurstoneLab) |
 ---
 **Tip / Consejo:** In the jamovi library there is no individual link per module — search for the exact module name in the left column (e.g. AssumptionsLab), or search “Lab” to see the four modules together. Inside jamovi the library lists modules in order of arrival, not alphabetically, so knowing the exact name helps you find them. / En la biblioteca de jamovi no hay un enlace individual por módulo: busca el nombre exacto de la columna de la izquierda (p. ej. AssumptionsLab), o busca «Lab» para ver los cuatro módulos juntos. Dentro de jamovi la biblioteca los muestra por orden de llegada, no alfabético, así que conocer el nombre exacto ayuda a encontrarlos.
 
@@ -523,43 +523,53 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 <td>
 
 *Forced-choice questionnaires for jamovi: which statements were ranked together, what does the design compare, and how precise are the scores it gives?*
-*In development: prototype 0.2.0 checks the design, estimates the Thurstonian IRT model and gives scores with their standard errors.*
+*In development: version 1.1.0 plans a design by simulation, estimates the Thurstonian IRT model, gives scores with their error and compares groups.*
 
 </td>
 </tr>
 </table>
 
-**ThurstoneLab** is an open-source jamovi module, in development, for forced-choice questionnaires, in which a person ranks the statements of a block instead of rating each one. Thurstonian IRT models (Brown & Maydeu-Olivares, 2011) can turn those ranks into scores that compare persons, but only if the design is declared correctly: which statements formed each block, which trait each one measures and in which direction. ThurstoneLab checks that design first, and then estimates the model and the scores.
+**ThurstoneLab** is an open-source jamovi module, in development, for forced-choice questionnaires, in which a person ranks the statements of a block instead of rating each one. Thurstonian IRT models (Brown & Maydeu-Olivares, 2011) can turn those ranks into scores that compare persons, but only if the design is declared correctly: which statements formed each block, which trait each one measures and in which direction. ThurstoneLab checks that design first, estimates the model and the scores, compares groups and helps to plan a questionnaire before collecting data.
 
-> **Status: prototype 0.2.0.** It has been checked with simulated data only, not with real questionnaires yet, and it is not in the jamovi Library.
+> **Status: version 1.1.0, unreleased.** It has been checked with simulated data and with public real data, and it is not in the jamovi Library.
 
-- **No syntax to type:** each statement is dragged to its trait, as positive or reverse-keyed, and the blocks of three are generated in order or chosen by hand.
+- **The design by clicking or as text:** blocks of two, three or four, linked or not, with each statement positive or reverse-keyed in its trait.
+- **Several answer formats:** ranks, statements in order, paired comparisons, most/least and single choices.
 - **Checks before any model:** each block is checked against the declaration and against the ranks in the data (strict order, ties and incomplete rows). A statement forgotten in the traits is marked and does not shift the other blocks.
 - **The design, drawn:** a block map shows which statements were ranked together, and a comparison matrix shows which statements and traits are never compared.
-- **Estimation:** the Thurstonian IRT model with the [ThurMod](https://CRAN.R-project.org/package=ThurMod) and [lavaan](https://CRAN.R-project.org/package=lavaan) R packages (ULSMV or WLSMV), with fit corrected for redundant comparisons, loadings with intervals and trait correlations.
+- **Estimation:** the Thurstonian IRT model with the [ThurMod](https://CRAN.R-project.org/package=ThurMod) and [lavaan](https://CRAN.R-project.org/package=lavaan) R packages (ULSMV or WLSMV), with fit corrected for redundant comparisons, loadings with intervals, trait correlations and comparison with other models.
 - **Scores with their error:** a score and a standard error per person and trait, with the reliability of each trait; they can be saved to the data. A solution that cannot be used gives no scores, and the report says why.
-- **Teaching, not only computing:** key findings, an interpretation with its sources, a methods paragraph and the equivalent R code.
-- **Checked:** designs and estimation are compared with ThurMod and lavaan, and the prototype has been used in jamovi 28.21 for Windows with the bundled example, a simulated questionnaire of 30 statements, three traits and 1000 persons, in which the 95% intervals of the scores hold the true value 95.1% of the time.
+- **Precision and groups:** the error along each trait, invariance, differential item functioning and differences in the traits.
+- **Planning:** reachable reliability, sample size and block size by simulation, and the model written for Mplus as text.
+- **Teaching, not only computing:** interpretations of your own numbers, help for each table and plot, a methods paragraph and the equivalent R code.
+- **Checked:** against ThurMod and lavaan, with simulated data and with public responses to a HEXACO-60 questionnaire in blocks of three (Li et al., 2025).
 - Interface and report in **English and Spanish**, following jamovi's language.
-- **Current limits:** unlinked blocks of three with complete ranks, one column per statement. **Next:** trying it with real data, and reading other formats and block sizes.
+- **Current limits:** one block size per analysis, no norms or cut-off scores, and group comparison only with complete ranks.
 
-*ThurstoneLab es un módulo de código abierto para jamovi, en desarrollo, para cuestionarios de elección forzada, en los que la persona ordena las afirmaciones de un bloque en lugar de valorar cada una. Los modelos TRI thurstonianos (Brown y Maydeu-Olivares, 2011) pueden convertir esos rangos en puntuaciones que comparan personas, pero solo si el diseño está bien declarado: qué afirmaciones formaron cada bloque, qué rasgo mide cada una y en qué dirección. ThurstoneLab revisa primero ese diseño y después estima el modelo y las puntuaciones.*
+*ThurstoneLab es un módulo de código abierto para jamovi, en desarrollo, para cuestionarios de elección forzada, en los que la persona ordena las afirmaciones de un bloque en lugar de valorar cada una. Los modelos TRI thurstonianos (Brown y Maydeu-Olivares, 2011) pueden convertir esos rangos en puntuaciones que comparan personas, pero solo si el diseño está bien declarado: qué afirmaciones formaron cada bloque, qué rasgo mide cada una y en qué dirección. ThurstoneLab revisa primero ese diseño, estima el modelo y las puntuaciones, compara grupos y ayuda a planificar un cuestionario antes de recoger datos.*
 
-- *Estado: prototipo 0.2.0. Solo se ha comprobado con datos simulados, todavía no con cuestionarios reales, y no está en la biblioteca de jamovi.*
-- *Sin escribir sintaxis: cada afirmación se arrastra a su rasgo, como positiva o inversa, y los bloques de tres se generan en orden o se eligen a mano.*
+- *Estado: versión 1.1.0, sin publicar. Se ha comprobado con datos simulados y con datos reales públicos, y no está en la biblioteca de jamovi.*
+- *El diseño con cajas o como texto: bloques de dos, tres o cuatro, enlazados o no, con cada afirmación positiva o inversa en su rasgo.*
+- *Varios formatos de respuesta: rangos, afirmaciones en orden, comparaciones pareadas, más/menos y elección única.*
 - *Comprobaciones antes de cualquier modelo: cada bloque se contrasta con lo declarado y con los rangos de los datos (orden estricto, empates y filas incompletas). Una afirmación olvidada en los rasgos queda señalada y no desplaza los demás bloques.*
 - *El diseño, dibujado: un mapa de bloques muestra qué afirmaciones se ordenaron juntas, y una matriz de comparaciones muestra qué afirmaciones y rasgos nunca se comparan.*
-- *Estimación: el modelo TRI thurstoniano con los paquetes de R ThurMod y lavaan (ULSMV o WLSMV), con el ajuste corregido por las comparaciones redundantes, cargas con intervalos y correlaciones entre rasgos.*
+- *Estimación: el modelo TRI thurstoniano con los paquetes de R ThurMod y lavaan (ULSMV o WLSMV), con el ajuste corregido por las comparaciones redundantes, cargas con intervalos, correlaciones entre rasgos y comparación con otros modelos.*
 - *Puntuaciones con su error: una puntuación y un error estándar por persona y rasgo, con la fiabilidad de cada rasgo; se pueden guardar en los datos. Si la solución no se puede usar, no da puntuaciones y el informe dice por qué.*
-- *Enseñar, no solo calcular: hallazgos clave, una interpretación con sus fuentes, un párrafo de métodos y el código R equivalente.*
-- *Comprobado: los diseños y la estimación se comparan con ThurMod y lavaan, y el prototipo se ha usado en jamovi 28.21 para Windows con el ejemplo incluido, un cuestionario simulado de 30 afirmaciones, tres rasgos y 1000 personas, en el que los intervalos del 95 % de las puntuaciones contienen el valor verdadero el 95,1 % de las veces.*
+- *Precisión y grupos: el error a lo largo de cada rasgo, invarianza, funcionamiento diferencial y diferencias en los rasgos.*
+- *Planificación: fiabilidad alcanzable, tamaño de muestra y tamaño de bloque por simulación, y el modelo escrito para Mplus como texto.*
+- *Enseñar, no solo calcular: interpretaciones con sus propios números, ayuda para cada tabla y gráfico, un párrafo de métodos y el código R equivalente.*
+- *Comprobado: frente a ThurMod y lavaan, con datos simulados y con las respuestas públicas a un cuestionario HEXACO-60 en bloques de tres (Li et al., 2025).*
 - *Interfaz e informe en inglés y español, siguiendo el idioma de jamovi.*
-- *Límites actuales: bloques de tres sin enlazar y con rangos completos, una columna por afirmación. Lo siguiente: probarlo con datos reales y leer otros formatos y tamaños de bloque.*
+- *Límites actuales: un solo tamaño de bloque por análisis, sin baremos ni puntos de corte, y comparación entre grupos solo con rangos completos.*
 
 <p>
   <a href="https://github.com/ArchieJamDev/ThurstoneLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
-  <img src="https://img.shields.io/badge/status-prototype%200.2.0-E6AC40" alt="Status: prototype 0.2.0">
+  <img src="https://img.shields.io/badge/version-1.1.0%20unreleased-E6AC40" alt="Version 1.1.0, unreleased">
   <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-ThurstoneLab&label=views&color=lightgrey&style=flat" alt="Views">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ArchieJamDev/ArchieJamDev/main/ThurstoneLab_demo.gif" width="90%" alt="ThurstoneLab demo">
 </p>
 
 <details>
