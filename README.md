@@ -55,9 +55,9 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 
 ### Install from the jamovi Library / Instalar desde la biblioteca de jamovi
 
-**English:** The easiest way to use these modules is inside jamovi: click **Modules (+) → jamovi library**, search for the module name and click **Install**. A first installation needs no restart; after updating a module, restart jamovi so that it runs the new version. Four modules are already in the official jamovi library. Two more are archived in Zenodo; until they are in the library, their GitHub pages explain how to install them. ThurstoneLab has a stable version, 1.2.0, that is installed from its GitHub page; it is not in the library or in Zenodo.
+**English:** The easiest way to use these modules is inside jamovi: click **Modules (+) → jamovi library**, search for the module name and click **Install**. A first installation needs no restart; after updating a module, restart jamovi so that it runs the new version. Four modules are already in the official jamovi library. Three more are archived in Zenodo; until they are in the library, their GitHub pages explain how to install them.
 
-**Español:** La forma más fácil de usar estos módulos es dentro de jamovi: haz clic en **Módulos (+) → biblioteca de jamovi**, busca el nombre del módulo y pulsa **Instalar**. La primera instalación no requiere reiniciar; al actualizar un módulo, reinicia jamovi para que use la versión nueva. Cuatro módulos ya están en la biblioteca oficial de jamovi. Otros dos están archivados en Zenodo; mientras no estén en la biblioteca, sus páginas de GitHub explican cómo instalarlos. ThurstoneLab tiene una versión estable, la 1.2.0, que se instala desde su página de GitHub; no está en la biblioteca ni en Zenodo.
+**Español:** La forma más fácil de usar estos módulos es dentro de jamovi: haz clic en **Módulos (+) → biblioteca de jamovi**, busca el nombre del módulo y pulsa **Instalar**. La primera instalación no requiere reiniciar; al actualizar un módulo, reinicia jamovi para que use la versión nueva. Cuatro módulos ya están en la biblioteca oficial de jamovi. Otros tres están archivados en Zenodo; mientras no estén en la biblioteca, sus páginas de GitHub explican cómo instalarlos.
 
 | Module / Módulo | Status / Estado | Links / Enlaces |
 |---|---|---|
@@ -67,7 +67,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 | **PLSsemLab** | ✅ In the jamovi Library; latest release 1.3.1, submitted as an update / En la biblioteca de jamovi; última versión 1.3.1, enviada como actualización | [GitHub](https://github.com/ArchieJamDev/PLSsemLab) · [Zenodo](https://doi.org/10.5281/zenodo.24259622) |
 | **FiabilityLab** | 📦 Archived in Zenodo / Archivado en Zenodo | [GitHub](https://github.com/ArchieJamDev/FiabilityLab) · [Zenodo](https://doi.org/10.5281/zenodo.22682200) |
 | **ItemSemanticLab** | 📦 Archived in Zenodo; 1.3.1 submitted to the jamovi Library / Archivado en Zenodo; 1.3.1 enviada a la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ItemSemanticLab) · [Zenodo](https://doi.org/10.5281/zenodo.24652634) |
-| **ThurstoneLab** | ✅ Stable version 1.2.0, installed from GitHub; not in the jamovi Library / Versión estable 1.2.0, se instala desde GitHub; no está en la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ThurstoneLab) |
+| **ThurstoneLab** | 📦 Archived in Zenodo; stable version 1.2.0, not in the jamovi Library / Archivado en Zenodo; versión estable 1.2.0, no está en la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ThurstoneLab) · [Zenodo](https://doi.org/10.5281/zenodo.25695448) |
 ---
 **Tip / Consejo:** In the jamovi library there is no individual link per module — search for the exact module name in the left column (e.g. AssumptionsLab), or search “Lab” to see the four modules together. Inside jamovi the library lists modules in order of arrival, not alphabetically, so knowing the exact name helps you find them. / En la biblioteca de jamovi no hay un enlace individual por módulo: busca el nombre exacto de la columna de la izquierda (p. ej. AssumptionsLab), o busca «Lab» para ver los cuatro módulos juntos. Dentro de jamovi la biblioteca los muestra por orden de llegada, no alfabético, así que conocer el nombre exacto ayuda a encontrarlos.
 
@@ -565,6 +565,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - *Límites actuales: un solo tamaño de bloque por análisis, sin baremos ni puntos de corte, y comparación entre grupos solo con rangos completos.*
 
 <p>
+  <a href="https://doi.org/10.5281/zenodo.25695448"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25695448.svg" alt="DOI (all versions, resolves to the latest)"></a>
   <a href="https://github.com/ArchieJamDev/ThurstoneLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
   <img src="https://img.shields.io/badge/version-1.2.0%20stable-4C9A5F" alt="Version 1.2.0, stable">
   <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-ThurstoneLab&label=views&color=lightgrey&style=flat" alt="Views">
