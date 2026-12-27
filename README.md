@@ -42,12 +42,12 @@
 
 ### About me
 
-I am a psychologist with a Ph.D. and over 20 years of experience working at the intersection of quantitative research, higher education, and data science. Throughout my academic career (as a Senior Professor at UCAB and UNIMET) and my work in organizational consulting, I have specialized in turning complex quantitative methodology into accessible, teaching-oriented tools.  My current focus merges advanced data analysis (Python, R, SQL, Power BI) with edtech and open-source statistical software development. I build jamovi modules such as AssumptionsLab, FiabilityLab, EGAnetLab, MokkenLab, PLSsemLab, ItemSemanticLab and the new ThurstoneLab and NarrativeLab (both in development), specifically created to provide pedagogical support, simplify assumption checking, and enhance methodological training for researchers and students.  
+I am a psychologist with a Ph.D. and over 20 years of experience working at the intersection of quantitative research, higher education, and data science. Throughout my academic career (as a Senior Professor at UCAB and UNIMET) and my work in organizational consulting, I have specialized in turning complex quantitative methodology into accessible, teaching-oriented tools.  My current focus merges advanced data analysis (Python, R, SQL, Power BI) with edtech and open-source statistical software development. I build jamovi modules such as AssumptionsLab, FiabilityLab, EGAnetLab, MokkenLab, PLSsemLab, ItemSemanticLab and ThurstoneLab, and the new NarrativeLab (in development), specifically created to provide pedagogical support, simplify assumption checking, and enhance methodological training for researchers and students.  
 
 I combine published scientific research with the creation of educational software and research tools designed to make data analysis intuitive, rigorous, and actionable.
 
 ### Sobre mí
-<i>Soy psicólogo con doctorado y más de 20 años de experiencia en la intersección entre la investigación cuantitativa, la educación superior y la ciencia de datos aplicada. A lo largo de mi trayectoria académica (como Profesor Titular en la UCAB y UNIMET) y mi práctica en consultoría organizacional, me he especializado en transformar la complejidad metodológica en herramientas accesibles y didácticas.  Mi enfoque actual combina el análisis avanzado de datos (Python, R, SQL, Power BI) con el desarrollo de software educativo y estadístico de código abierto. Soy creador de módulos para jamovi como AssumptionsLab, FiabilityLab, EGAnetLab, MokkenLab, PLSsemLab, ItemSemanticLab y los nuevos ThurstoneLab y NarrativeLab (ambos en desarrollo), diseñados específicamente para brindar acompañamiento pedagógico, facilitar la verificación rigurosa de supuestos e impulsar el aprendizaje práctico de la estadística en entornos universitarios e investigadores.  
+<i>Soy psicólogo con doctorado y más de 20 años de experiencia en la intersección entre la investigación cuantitativa, la educación superior y la ciencia de datos aplicada. A lo largo de mi trayectoria académica (como Profesor Titular en la UCAB y UNIMET) y mi práctica en consultoría organizacional, me he especializado en transformar la complejidad metodológica en herramientas accesibles y didácticas.  Mi enfoque actual combina el análisis avanzado de datos (Python, R, SQL, Power BI) con el desarrollo de software educativo y estadístico de código abierto. Soy creador de módulos para jamovi como AssumptionsLab, FiabilityLab, EGAnetLab, MokkenLab, PLSsemLab, ItemSemanticLab y ThurstoneLab, y el nuevo NarrativeLab (en desarrollo), diseñados específicamente para brindar acompañamiento pedagógico, facilitar la verificación rigurosa de supuestos e impulsar el aprendizaje práctico de la estadística en entornos universitarios e investigadores.  
 
 Combino la investigación científica publicada con el diseño de soluciones EdTech y herramientas de apoyo metodológico que humanizan la enseñanza de los datos y optimizan la toma de decisiones basada en evidencia. </i>
 
@@ -55,9 +55,9 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 
 ### Install from the jamovi Library / Instalar desde la biblioteca de jamovi
 
-**English:** The easiest way to use these modules is inside jamovi: click **Modules (+) → jamovi library**, search for the module name and click **Install**. A first installation needs no restart; after updating a module, restart jamovi so that it runs the new version. Four modules are already in the official jamovi library. Two more are archived in Zenodo; until they are in the library, their GitHub pages explain how to install them. ThurstoneLab is in development: it is not in the library or in Zenodo yet.
+**English:** The easiest way to use these modules is inside jamovi: click **Modules (+) → jamovi library**, search for the module name and click **Install**. A first installation needs no restart; after updating a module, restart jamovi so that it runs the new version. Four modules are already in the official jamovi library. Two more are archived in Zenodo; until they are in the library, their GitHub pages explain how to install them. ThurstoneLab has a stable version, 1.1.0, that is installed from its GitHub page; it is not in the library or in Zenodo.
 
-**Español:** La forma más fácil de usar estos módulos es dentro de jamovi: haz clic en **Módulos (+) → biblioteca de jamovi**, busca el nombre del módulo y pulsa **Instalar**. La primera instalación no requiere reiniciar; al actualizar un módulo, reinicia jamovi para que use la versión nueva. Cuatro módulos ya están en la biblioteca oficial de jamovi. Otros dos están archivados en Zenodo; mientras no estén en la biblioteca, sus páginas de GitHub explican cómo instalarlos. ThurstoneLab está en desarrollo: todavía no está en la biblioteca ni en Zenodo.
+**Español:** La forma más fácil de usar estos módulos es dentro de jamovi: haz clic en **Módulos (+) → biblioteca de jamovi**, busca el nombre del módulo y pulsa **Instalar**. La primera instalación no requiere reiniciar; al actualizar un módulo, reinicia jamovi para que use la versión nueva. Cuatro módulos ya están en la biblioteca oficial de jamovi. Otros dos están archivados en Zenodo; mientras no estén en la biblioteca, sus páginas de GitHub explican cómo instalarlos. ThurstoneLab tiene una versión estable, la 1.1.0, que se instala desde su página de GitHub; no está en la biblioteca ni en Zenodo.
 
 | Module / Módulo | Status / Estado | Links / Enlaces |
 |---|---|---|
@@ -67,7 +67,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 | **PLSsemLab** | ✅ In the jamovi Library; latest release 1.3.1, submitted as an update / En la biblioteca de jamovi; última versión 1.3.1, enviada como actualización | [GitHub](https://github.com/ArchieJamDev/PLSsemLab) · [Zenodo](https://doi.org/10.5281/zenodo.24259622) |
 | **FiabilityLab** | 📦 Archived in Zenodo / Archivado en Zenodo | [GitHub](https://github.com/ArchieJamDev/FiabilityLab) · [Zenodo](https://doi.org/10.5281/zenodo.22682200) |
 | **ItemSemanticLab** | 📦 Archived in Zenodo; 1.3.1 submitted to the jamovi Library / Archivado en Zenodo; 1.3.1 enviada a la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ItemSemanticLab) · [Zenodo](https://doi.org/10.5281/zenodo.24652634) |
-| **ThurstoneLab** | 🧪 Version 1.1.0, unreleased; not in the jamovi Library yet / Versión 1.1.0, sin publicar; todavía no está en la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ThurstoneLab) |
+| **ThurstoneLab** | ✅ Stable version 1.1.0, installed from GitHub; not in the jamovi Library / Versión estable 1.1.0, se instala desde GitHub; no está en la biblioteca de jamovi | [GitHub](https://github.com/ArchieJamDev/ThurstoneLab) |
 ---
 **Tip / Consejo:** In the jamovi library there is no individual link per module — search for the exact module name in the left column (e.g. AssumptionsLab), or search “Lab” to see the four modules together. Inside jamovi the library lists modules in order of arrival, not alphabetically, so knowing the exact name helps you find them. / En la biblioteca de jamovi no hay un enlace individual por módulo: busca el nombre exacto de la columna de la izquierda (p. ej. AssumptionsLab), o busca «Lab» para ver los cuatro módulos juntos. Dentro de jamovi la biblioteca los muestra por orden de llegada, no alfabético, así que conocer el nombre exacto ayuda a encontrarlos.
 
@@ -523,15 +523,15 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 <td>
 
 *Forced-choice questionnaires for jamovi: which statements were ranked together, what does the design compare, and how precise are the scores it gives?*
-*In development: version 1.1.0 plans a design by simulation, estimates the Thurstonian IRT model, gives scores with their error and compares groups.*
+*Version 1.1.0 plans a design by simulation, estimates the Thurstonian IRT model, gives scores with their error and compares groups.*
 
 </td>
 </tr>
 </table>
 
-**ThurstoneLab** is an open-source jamovi module, in development, for forced-choice questionnaires, in which a person ranks the statements of a block instead of rating each one. Thurstonian IRT models (Brown & Maydeu-Olivares, 2011) can turn those ranks into scores that compare persons, but only if the design is declared correctly: which statements formed each block, which trait each one measures and in which direction. ThurstoneLab checks that design first, estimates the model and the scores, compares groups and helps to plan a questionnaire before collecting data.
+**ThurstoneLab** is an open-source jamovi module for forced-choice questionnaires, in which a person ranks the statements of a block instead of rating each one. Thurstonian IRT models (Brown & Maydeu-Olivares, 2011) can turn those ranks into scores that compare persons, but only if the design is declared correctly: which statements formed each block, which trait each one measures and in which direction. ThurstoneLab checks that design first, estimates the model and the scores, compares groups and helps to plan a questionnaire before collecting data.
 
-> **Status: version 1.1.0, unreleased.** It has been checked with simulated data and with public real data, and it is not in the jamovi Library.
+> **Status: version 1.1.0, stable.** It has been checked with simulated data and with public real data, and it is not in the jamovi Library.
 
 - **The design by clicking or as text:** blocks of two, three or four, linked or not, with each statement positive or reverse-keyed in its trait.
 - **Several answer formats:** ranks, statements in order, paired comparisons, most/least and single choices.
@@ -547,9 +547,9 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 - Interface and report in **English and Spanish**, following jamovi's language.
 - **Current limits:** one block size per analysis, no norms or cut-off scores, and group comparison only with complete ranks.
 
-*ThurstoneLab es un módulo de código abierto para jamovi, en desarrollo, para cuestionarios de elección forzada, en los que la persona ordena las afirmaciones de un bloque en lugar de valorar cada una. Los modelos TRI thurstonianos (Brown y Maydeu-Olivares, 2011) pueden convertir esos rangos en puntuaciones que comparan personas, pero solo si el diseño está bien declarado: qué afirmaciones formaron cada bloque, qué rasgo mide cada una y en qué dirección. ThurstoneLab revisa primero ese diseño, estima el modelo y las puntuaciones, compara grupos y ayuda a planificar un cuestionario antes de recoger datos.*
+*ThurstoneLab es un módulo de jamovi, de código abierto, para cuestionarios de elección forzada, en los que la persona ordena las afirmaciones de un bloque en lugar de valorar cada una. Los modelos TRI thurstonianos (Brown y Maydeu-Olivares, 2011) pueden convertir esos rangos en puntuaciones que comparan personas, pero solo si el diseño está bien declarado: qué afirmaciones formaron cada bloque, qué rasgo mide cada una y en qué dirección. ThurstoneLab revisa primero ese diseño, estima el modelo y las puntuaciones, compara grupos y ayuda a planificar un cuestionario antes de recoger datos.*
 
-- *Estado: versión 1.1.0, sin publicar. Se ha comprobado con datos simulados y con datos reales públicos, y no está en la biblioteca de jamovi.*
+- *Estado: versión 1.1.0, estable. Se ha comprobado con datos simulados y con datos reales públicos, y no está en la biblioteca de jamovi.*
 - *El diseño con cajas o como texto: bloques de dos, tres o cuatro, enlazados o no, con cada afirmación positiva o inversa en su rasgo.*
 - *Varios formatos de respuesta: rangos, afirmaciones en orden, comparaciones pareadas, más/menos y elección única.*
 - *Comprobaciones antes de cualquier modelo: cada bloque se contrasta con lo declarado y con los rangos de los datos (orden estricto, empates y filas incompletas). Una afirmación olvidada en los rasgos queda señalada y no desplaza los demás bloques.*
@@ -566,7 +566,7 @@ Combino la investigación científica publicada con el diseño de soluciones EdT
 
 <p>
   <a href="https://github.com/ArchieJamDev/ThurstoneLab/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
-  <img src="https://img.shields.io/badge/version-1.1.0%20unreleased-E6AC40" alt="Version 1.1.0, unreleased">
+  <img src="https://img.shields.io/badge/version-1.1.0%20stable-4C9A5F" alt="Version 1.1.0, stable">
   <img src="https://komarev.com/ghpvc/?username=ArchieJamDev-ThurstoneLab&label=views&color=lightgrey&style=flat" alt="Views">
 </p>
 
